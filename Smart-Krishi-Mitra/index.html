@@ -103,28 +103,28 @@
 
     <section id="featureArea" class="card" hidden>
 
-    <button onclick="closeFeature()">← वापस जाएँ</button>
+        <button onclick="closeFeature()">← वापस जाएँ</button>
 
-    <h2 id="featureTitle"></h2>
-    <p id="featureDescription"></p>
+        <h2 id="featureTitle"></h2>
+        <p id="featureDescription"></p>
 
-    <div id="aiChatBox" hidden>
+        <div id="aiChatBox" hidden>
 
-        <div id="chatMessages">
-            <p>🤖 नमस्ते किसान जी! खेती से जुड़ा सवाल पूछिए।</p>
+            <div id="chatMessages">
+                <p>🤖 नमस्ते किसान जी! खेती से जुड़ा सवाल पूछिए।</p>
+            </div>
+
+            <input
+                type="text"
+                id="aiQuestion"
+                placeholder="अपना सवाल लिखें..."
+            >
+
+            <button id="aiSendBtn">Send 🚀</button>
+
         </div>
 
-        <input
-            type="text"
-            id="aiQuestion"
-            placeholder="अपना सवाल लिखें..."
-        >
-
-        <button id="aiSendBtn">Send 🚀</button>
-
-    </div>
-
-</section>
+    </section>
 
 </main>
 
@@ -132,8 +132,10 @@
     © 2026 Smart Krishi Mitra | Made for Indian Farmers 🌱
 </footer>
 
-<!-- पहले सभी modules लोड होंगे -->
+<!-- पहले Language module लोड होगा -->
+<script src="js/language.js"></script>
 
+<!-- उसके बाद AI और दूसरे modules -->
 <script src="js/auth.js"></script>
 <script src="js/machinery.js"></script>
 <script src="js/ai-assistant.js"></script>
@@ -147,11 +149,9 @@
 <script src="js/community.js"></script>
 <script src="js/schemes.js"></script>
 <script src="js/notifications.js"></script>
-<script src="js/language.js"></script>
 <script src="js/admin.js"></script>
 
-<!-- अंत में मुख्य App -->
-
+<!-- सबसे आखिर में मुख्य App -->
 <script src="js/app.js"></script>
 
 </body>

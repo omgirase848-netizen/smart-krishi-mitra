@@ -1,0 +1,158 @@
+
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#14532d">
+    <title>Smart Krishi Mitra</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="header">
+    <div class="logo">🌱 Smart Krishi Mitra</div>
+    <button id="languageBtn">🌐 भाषा</button>
+</header>
+
+<main class="container">
+
+    <section class="welcome">
+        <h1 id="welcomeTitle">किसान का डिजिटल साथी 🌾</h1>
+        <p id="welcomeText">खेती की सभी जरूरी सुविधाएँ अब एक ही जगह।</p>
+    </section>
+
+    <section class="login card" id="loginSection">
+        <h2>👨‍🌾 किसान लॉगिन</h2>
+        <input type="text" id="farmerName" placeholder="किसान का नाम">
+        <input type="text" id="village" placeholder="गाँव का नाम">
+        <input type="tel" id="mobile" placeholder="मोबाइल नंबर">
+        <button id="loginBtn">Login करें</button>
+        <p id="loginMessage"></p>
+    </section>
+
+    <section id="dashboard" hidden>
+        <h2 id="helloFarmer">नमस्ते किसान जी!</h2>
+
+        <div class="feature-grid">
+
+            <div class="feature-card" onclick="openFeature('machinery')">
+                🚜 <h3>Machinery Rental</h3>
+                <p>Tractor और Harvester किराये पर लें।</p>
+            </div>
+
+            <div class="feature-card" onclick="openFeature('ai')">
+                🤖 <h3>AI Krishi Assistant</h3>
+                <p>खेती से जुड़े सवाल पूछें।</p>
+            </div>
+
+            <div class="feature-card" onclick="openFeature('weather')">
+                🌦️ <h3>Weather</h3>
+                <p>मौसम की जानकारी प्राप्त करें।</p>
+            </div>
+
+            <div class="feature-card" onclick="openFeature('mandi')">
+                📈 <h3>Mandi Rates</h3>
+                <p>फसलों के बाजार भाव देखें।</p>
+            </div>
+
+            <div class="feature-card" onclick="openFeature('soil')">
+                🧪 <h3>Soil Information</h3>
+                <p>मिट्टी की जानकारी प्राप्त करें।</p>
+            </div>
+
+            <div class="feature-card" onclick="openFeature('guide')">
+                🌱 <h3>Crop Guide</h3>
+                <p>फसलों की पूरी जानकारी।</p>
+            </div>
+
+            <div class="feature-card" onclick="openFeature('marketplace')">
+                🛒 <h3>Marketplace</h3>
+                <p>खेती का सामान देखें।</p>
+            </div>
+
+            <div class="feature-card" onclick="openFeature('community')">
+                👨‍🌾 <h3>Farmer Community</h3>
+                <p>दूसरे किसानों से जुड़ें।</p>
+            </div>
+
+            <div class="feature-card" onclick="openFeature('labour')">
+                👷 <h3>Labour Finder</h3>
+                <p>खेती के लिए मजदूर खोजें।</p>
+            </div>
+
+            <div class="feature-card" onclick="openFeature('schemes')">
+                🏛️ <h3>Government Schemes</h3>
+                <p>सरकारी योजनाओं की जानकारी।</p>
+            </div>
+
+            <div class="feature-card" onclick="openFeature('expense')">
+                💰 <h3>Expense Calculator</h3>
+                <p>खेती का खर्च और मुनाफा।</p>
+            </div>
+
+            <div class="feature-card" onclick="openFeature('notifications')">
+                🔔 <h3>Notifications</h3>
+                <p>जरूरी सूचनाएँ।</p>
+            </div>
+
+        </div>
+
+        <button id="logoutBtn" class="logout">Logout</button>
+    </section>
+
+    <section id="featureArea" class="card" hidden>
+
+    <button onclick="closeFeature()">← वापस जाएँ</button>
+
+    <h2 id="featureTitle"></h2>
+    <p id="featureDescription"></p>
+
+    <div id="aiChatBox" hidden>
+
+        <div id="chatMessages">
+            <p>🤖 नमस्ते किसान जी! खेती से जुड़ा सवाल पूछिए।</p>
+        </div>
+
+        <input
+            type="text"
+            id="aiQuestion"
+            placeholder="अपना सवाल लिखें..."
+        >
+
+        <button id="aiSendBtn">Send 🚀</button>
+
+    </div>
+
+</section>
+
+</main>
+
+<footer>
+    © 2026 Smart Krishi Mitra | Made for Indian Farmers 🌱
+</footer>
+
+<!-- पहले सभी modules लोड होंगे -->
+
+<script src="js/auth.js"></script>
+<script src="js/machinery.js"></script>
+<script src="js/ai-assistant.js"></script>
+<script src="js/weather.js"></script>
+<script src="js/mandi.js"></script>
+<script src="js/marketplace.js"></script>
+<script src="js/soil.js"></script>
+<script src="js/crop-guide.js"></script>
+<script src="js/expense-calculator.js"></script>
+<script src="js/labour.js"></script>
+<script src="js/community.js"></script>
+<script src="js/schemes.js"></script>
+<script src="js/notifications.js"></script>
+<script src="js/language.js"></script>
+<script src="js/admin.js"></script>
+
+<!-- अंत में मुख्य App -->
+
+<script src="js/app.js"></script>
+
+</body>
+</html>
